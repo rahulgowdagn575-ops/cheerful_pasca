@@ -18,18 +18,18 @@ Open the live demo in a modern web browser and use the on-screen controls to pla
 ## Controls
 | Button | Action |
 |---|---|
-| Steer left | ◀ Steer  [←] (Left arrow) |
-| Steer right | Steer ▶  [→] (Right arrow) |
-| Gas ▲ | Accelerate |  [↑] (Up arrow) |
-| Brake  | Slow down or stop | [Space] |
-| Reverse | Drive backwards | [↓] (Down arrow) |
-| Car | Switch vehicle | [E] |
+| Steer left | ◀ Steer / [←] (Left arrow) |
+| Steer right | Steer ▶ / [→] (Right arrow) |
+| Gas ▲ | Accelerate /  [↑] (Up arrow) |
+| Brake  | Slow down or stop / [Space] |
+| Reverse | Drive backwards / [↓] (Down arrow) |
+| Car | Switch vehicle / [E] |
 | View | Change camera view |
 | Job | Open or start a job |
-| Do it (Y) | Accept | [Y] |
-| Skip (N) | Decline | [N] |
+| Do it (Y) | Accept / [Y] |
+| Skip (N) | Decline / [N] |
 | Spray | Spray water (in-game action) |
-| Fire | Fire-related action | [F] |
+| Fire | Fire-related action / [F] |
 | Voice | Voice settings |
 | Quality | Graphics quality |
 
