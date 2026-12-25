@@ -18,8 +18,8 @@ Open the live demo in a modern web browser and use the on-screen controls to pla
 ## Controls
 | Button | Action |
 |---|---|
-| Steer left | ◀ Steer | [←] (Left arrow) |
-| Steer right | Steer ▶ | [→] (Right arrow) |
+| Steer left | ◀ Steer  [←] (Left arrow) |
+| Steer right | Steer ▶  [→] (Right arrow) |
 | Gas ▲ | Accelerate |  [↑] (Up arrow) |
 | Brake  | Slow down or stop | [Space] |
 | Reverse | Drive backwards | [↓] (Down arrow) |
